@@ -1,7 +1,7 @@
 {
-  "generado": "2026-12-14",
+  "generado": "2026-12-16",
   "origen": "public/data/grafo/grafo.trig.gz",
-  "sha256Origen": "758710315991b23379d00f16d4ca0c83add0eaaa3508b9aa0eb278f1f939f5c5",
+  "sha256Origen": "09854202bc3d4a8a78e729ebafeec2c990adb665fcdc3eba2d1710b72b6e41c5",
   "cuadruplos": 1915497,
   "porOmision": 84,
   "grafos": [
@@ -18,7 +18,7 @@
       "cuadruplos": 237558
     },
     {
-      "iri": "https://w3id.org/socratico/derivado/plataforma/2026-12-14",
+      "iri": "https://w3id.org/socratico/derivado/plataforma/2026-12-16",
       "cuadruplos": 135245
     },
     {
@@ -46,7 +46,7 @@
       "cuadruplos": 6850
     },
     {
-      "iri": "https://w3id.org/socratico/derivado/identidad/2026-12-14",
+      "iri": "https://w3id.org/socratico/derivado/identidad/2026-12-16",
       "cuadruplos": 1107
     },
     {
